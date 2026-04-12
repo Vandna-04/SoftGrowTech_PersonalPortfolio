@@ -2,20 +2,20 @@
 Learning web development and experimenting
 
  Vandna Portfolio Website
- Description
+# Description
 This is a personal portfolio website created using HTML, CSS, and JavaScript. It showcases my skills, projects, and contact information.
- Features
+# Features
 * Responsive design
 * Navigation menu with burger icon (mobile view)
 * Sections: About, Skills, Projects, Contact
- Files Included
+# Files Included
 * index.html (main structure)
 * style.css (design & layout)
 * script.js (menu functionality)
- How to Run
+# How to Run
 1. Download or clone the repository
 2. Open index.html in any web browser
-Technologies Used
+#Technologies Used
 * HTML
 * CSS
 * JavaScript
